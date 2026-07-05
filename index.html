@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+  font-family: Arial, sans-serif;
+  background-image:url("https://res.cloudinary.com/dwfzagw47/image/upload/v1782665724/2384075_kzoigv.jpg");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#quiz-Container {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+  box-shadow: 20px 20px 40px #1a252f, -20px -20px 40px #3e4f60;
+}
+
+h1 {
+  color: #333;
+  padding-top:50px;
+}
+
+#progress {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+#question {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#options button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#options button:hover {
+  background: #0056b3;
+}
+
+#submit {
+  margin-top: 15px;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#submit:hover {
+  background: #1e7e34;
+}
+
+#feedback {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#score {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+}
+
+        
+
+    </style>
+   
+</head>
+<body id="bodyy">
+    <div id="quiz-Container">
+        <h1 style="text-align: center;padding-top: 50px;">Quiz Web Page</h1>
+        <div id="progress" style="text-align: center;"></div>
+        <br>
+        <div id="question" style="text-align: center;"></div>
+        <br>
+        <div id="options" style="text-align: center;"></div>
+        <br>
+        <div id="submit" style="text-align: center;"><button>Submit Answer</button></div>
+        <br>
+        <div id="feedback" style="text-align: center;"></div>
+        <br>
+        <div id="score" style="text-align: center;"></div>
+    </div>
+    <script src="quizjs.js"></script>
+</body>
+</html>
